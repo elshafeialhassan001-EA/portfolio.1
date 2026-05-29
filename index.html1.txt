@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alhassan Elshafei | Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(0, 0, 0, 0.4); backdrop-filter: blur(12px); }
+        .scroll-indicator { animation: bounce 2s infinite; }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-slate-200 selection:bg-red-900 selection:text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass border-b border-red-900/20">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-bold text-lg tracking-tight text-white hover:text-red-500 transition-colors">AE</a>
+            
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-red-500 transition-all">About</a>
+                <a href="#experience" class="hover:text-red-500 transition-all">Experience</a>
+                <a href="#skills" class="hover:text-red-500 transition-all">Skills</a>
+                <a href="#education" class="hover:text-red-500 transition-all">Education</a>
+            </div>
+
+            <button id="mobile-toggle" class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-neutral-900 border-b border-red-900/30 p-6 flex flex-col space-y-4 text-center">
+            <a href="#about" class="block py-2">About</a>
+            <a href="#experience" class="block py-2">Experience</a>
+            <a href="#skills" class="block py-2">Skills</a>
+            <a href="#education" class="block py-2">Education</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-24 md:py-32">
+        <header class="mb-24 flex flex-col items-start min-h-[60vh] justify-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white leading-tight">Alhassan<br><span class="text-red-600">Elshafei.</span></h1>
+            <p class="text-xl md:text-2xl text-slate-400 max-w-2xl leading-relaxed mb-12">
+                Customer Service & Escalation Specialist with a record of turning the hardest customer moments into lasting loyalty.
+            </p>
+            <a href="#about" class="scroll-indicator text-red-500 flex items-center gap-2 font-medium">
+                Scroll <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 10.293a1 1 0 010 1.414l-6 6a1 1 0 01-1.414 0l-6-6a1 1 0 111.414-1.414L9 14.586V3a1 1 0 012 0v11.586l4.293-4.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
+            </a>
+        </header>
+
+        <section id="about" class="mb-24">
+            <h2 class="text-sm font-semibold uppercase tracking-widest text-red-500 mb-8 flex items-center gap-4">
+                01 — Profile
+                <span class="h-px flex-1 bg-red-900/30"></span>
+            </h2>
+            <div class="space-y-6 text-lg text-slate-300 leading-relaxed">
+                <p>Customer Service and Escalation Specialist with experience in financial services, fraud prevention, customer advocacy, and high-priority case resolution. Skilled in handling sensitive financial data, resolving complex customer issues, and maintaining high satisfaction scores.</p>
+                <p>Strong background in communication, problem-solving, and operational support — backed by a Bachelor's degree in Business Information Systems with Honours.</p>
+            </div>
+        </section>
+
+        <section id="experience" class="mb-24">
+            <h2 class="text-sm font-semibold uppercase tracking-widest text-red-500 mb-12 flex items-center gap-4">
+                02 — History
+                <span class="h-px flex-1 bg-red-900/30"></span>
+            </h2>
+            <div class="space-y-12">
+                <!-- Escalation Specialist -->
+                <div class="group relative pl-8 border-l-2 border-red-900/50 hover:border-red-500 transition-colors">
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 bg-red-600 rounded-full shadow-[0_0_10px_rgba(220,38,38,0.5)]"></div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-red-400 transition-colors">Escalation Specialist <span class="text-slate-500 font-normal">at TTEC</span></h3>
+                    <p class="text-sm text-slate-400 mb-4">07/2025 — 11/2025 • Cairo, Egypt</p>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm">
+                        <li>Managed high-priority escalations from Customer Advocacy and Card Services as the final point of resolution.</li>
+                        <li>Maintained customer satisfaction scores exceeding 90% while resolving sensitive cases.</li>
+                        <li>Collaborated with cross-functional teams to identify recurring technical/operational issues.</li>
+                        <li>Handled sensitive financial information while ensuring strict compliance.</li>
+                    </ul>
+                </div>
+                <!-- Card Services -->
+                <div class="group relative pl-8 border-l-2 border-neutral-700 hover:border-neutral-500 transition-colors">
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 bg-neutral-600 rounded-full"></div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-neutral-300 transition-colors">Card Services <span class="text-slate-500 font-normal">at TTEC</span></h3>
+                    <p class="text-sm text-slate-400 mb-4">02/2025 — 07/2025 • Cairo, Egypt</p>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm">
+                        <li>Provided support for card usage, payment troubleshooting, and transaction inquiries.</li>
+                        <li>Investigated unauthorized activity following strict fraud prevention protocols.</li>
+                        <li>Identified suspicious patterns and escalated cases to Trust & Safety teams.</li>
+                    </ul>
+                </div>
+                <!-- Customer Advocate -->
+                <div class="group relative pl-8 border-l-2 border-neutral-700 hover:border-neutral-500 transition-colors">
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 bg-neutral-600 rounded-full"></div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-neutral-300 transition-colors">Customer Advocate <span class="text-slate-500 font-normal">at TTEC</span></h3>
+                    <p class="text-sm text-slate-400 mb-4">09/2024 — 02/2025 • Cairo, Egypt</p>
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm">
+                        <li>Delivered high-quality multi-channel support (phone, email, chat).</li>
+                        <li>Promoted within six months due to strong performance and product knowledge.</li>
+                        <li>Built positive relationships contributing to retention and satisfaction goals.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="mb-24">
+            <h2 class="text-sm font-semibold uppercase tracking-widest text-red-500 mb-12 flex items-center gap-4">
+                03 — Expertise
+                <span class="h-px flex-1 bg-red-900/30"></span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-neutral-900/50 p-6 rounded-xl border border-red-900/20">
+                    <h4 class="font-bold mb-4 text-white">Technical</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">CRM Software</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">MS Office</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Data Entry</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Live Chat</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Documentation</span>
+                    </div>
+                </div>
+                <div class="bg-neutral-900/50 p-6 rounded-xl border border-red-900/20">
+                    <h4 class="font-bold mb-4 text-white">Operational</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Escalation Mgmt</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Fraud Prevention</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Risk Mitigation</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Dispute Resolution</span>
+                    </div>
+                </div>
+                <div class="bg-neutral-900/50 p-6 rounded-xl border border-red-900/20">
+                    <h4 class="font-bold mb-4 text-white">Soft Skills</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Communication</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Active Listening</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Empathy</span>
+                        <span class="px-3 py-1 bg-red-950/30 text-red-200 border border-red-900/50 rounded text-xs">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="mb-24">
+            <h2 class="text-sm font-semibold uppercase tracking-widest text-red-500 mb-12 flex items-center gap-4">
+                04 — Background
+                <span class="h-px flex-1 bg-red-900/30"></span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-bold text-white">Bachelor of Science in Business Information Systems (Honours)</h3>
+                    <p class="text-slate-400">Modern Academy — Cairo, Egypt</p>
+                    <p class="text-slate-500 text-sm mt-1">September 2021 — June 2025</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white">Languages</h3>
+                    <p class="text-slate-400">Arabic — Native</p>
+                    <p class="text-slate-400">English — Fluent</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="border-t border-neutral-800 pt-8 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+            <p>Cairo, Egypt</p>
+            <p>© 2026 Alhassan Elshafei. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
